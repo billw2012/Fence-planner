@@ -1,0 +1,24 @@
+{
+  "fence_height": 1800,
+  "num_rails": 3,
+  "preferred_post_spacing": 2400,
+  "lawn_post_sink_depth": 600,
+  "available_post_lengths": [
+    { "length": 2400, "cost": 8.50 },
+    { "length": 3000, "cost": 10.00 },
+    { "length": 3600, "cost": 12.00 }
+  ],
+  "available_rail_lengths": [
+    { "length": 1800, "cost": 5.00 },
+    { "length": 2400, "cost": 6.50 },
+    { "length": 3000, "cost": 8.00 },
+    { "length": 3600, "cost": 9.50 },
+    { "length": 4200, "cost": 11.00 },
+    { "length": 4800, "cost": 12.00 }
+  ],
+  "sections": [
+    { "name": "North side", "length": 12000, "mounting": "lawn" },
+    { "name": "East side",  "length": 8500,  "mounting": "wall" },
+    { "name": "South side", "length": 9600,  "mounting": "lawn" }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "fence_height": 1000,
+  "num_rails": 3,
+  "preferred_post_spacing": 2400,
+  "lawn_post_sink_depth": 600,
+  "available_post_lengths": [2400, 3000, 3600],
+  "available_rail_lengths": [1800, 2400, 3000, 3600, 4200, 4800],
+  "sections": [
+    { "name": "North side", "length": 12000, "mounting": "lawn" },
+    { "name": "East side",  "length": 8500,  "mounting": "wall" },
+    { "name": "South side", "length": 9600,  "mounting": "lawn" }
+  ]
+}
